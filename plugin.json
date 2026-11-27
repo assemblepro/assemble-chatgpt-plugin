@@ -19,7 +19,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Assemble",
+        "displayName": "Assemble Pro",
         "shortDescription": "Construction takeoff & quotes",
         "longDescription": "Assemble is construction takeoff and estimating software for builders, contractors and estimators. Connect your Assemble workspace to measure PDF drawings, price jobs from your own library, and build estimates in the conversation.\n\nWhat you can do:\n- Measure drawings: ChatGPT looks at a sheet and proposes lines, areas and counts; Assemble snaps them to the drawing's linework at the sheet's scale and computes the quantities.\n- Price jobs: turn the takeoff into an estimate from your library, assemblies and templates, and set markup, margin and tax.\n- Keep prices current: apply a supplier price list or reprice a category by a percentage.\n- Answer questions about jobs, customers, order lists and your pipeline.\n\nEvery change is shown as a preview and saved only when you confirm. Sending an estimate to a customer always needs your explicit go-ahead. Works in metric and imperial units.\n\nWho it's for: people who already use Assemble to estimate construction work. You need an Assemble account and sign in when you connect.\n\nLimitations: Assemble works from the drawings and library in your workspace. It does not estimate from photos, look up live supplier prices, or take payments.",
         "developerName": "Assemble Pro",
